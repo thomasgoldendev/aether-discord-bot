@@ -1,12 +1,17 @@
-const config = require('../config');
-const { useMainPlayer, GuildQueueEvent } = require('discord-player');
-const players = useMainPlayer();
+const { GuildQueueEvent } = require('discord-player');
 
 module.exports = {
   name: GuildQueueEvent.error,
   type: 'Player',
+
+  /**
+   * @param { import('discord-player').GuildQueue } queue
+   * @param { Error } error
+   */
+
   execute: async (queue, error) => {
-    console.log('==== Error ====');
-    console.log(error);
+    queue.player.client?.errorLog('Player Error');
+    queue.player.client?.errorLog(error.message);
+    console.log(error.stack);
   },
 };
