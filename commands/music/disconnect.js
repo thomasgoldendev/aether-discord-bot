@@ -1,4 +1,4 @@
-const { useQueue } = require("discord-player");
+const { getPlayer } = require("ziplayer");
 
 module.exports.data = {
 	name: "disconnect",
@@ -16,15 +16,15 @@ module.exports.data = {
  */
 
 module.exports.execute = async ({ interaction, lang }) => {
-	await interaction.deferReply();
-	const queue = useQueue(interaction.guild.id);
-	if (!queue) {
+	await interaction.deferReply({ withResponse: true });
+	const player = getPlayer(interaction.guild.id);
+	if (!player.connection) {
 		await interaction?.guild?.members?.me?.voice?.disconnect();
 		await interaction.editReply(lang.music.Disconnect);
 		return;
 	}
-	if (queue.metadata.LockStatus && queue.metadata.requestedBy?.id !== interaction.user?.id) return;
-	await queue?.metadata?.mess?.edit({ components: [] }).catch((e) => {});
-	queue.delete();
+	if (player.userdata.LockStatus && player.userdata.requestedBy?.id !== interaction.user?.id) return;
+	await player.userdata?.mess?.edit({ components: [] }).catch((e) => {});
+	player.destroy();
 	await interaction.editReply(lang.music.DisconnectDes);
 };
