@@ -1,5 +1,5 @@
 const { ModalBuilder, TextInputBuilder, TextInputStyle, ActionRowBuilder } = require("discord.js");
-const { requireBuilderSession } = require("../../utils/guildCommandBuilderActions");
+const { useHooks } = require("zihooks");
 
 module.exports.data = {
 	name: "B_guildcmd_setcolor",
@@ -7,7 +7,8 @@ module.exports.data = {
 };
 
 module.exports.execute = async ({ interaction }) => {
-	const session = await requireBuilderSession(interaction);
+	const builderActions = useHooks.get("functions")?.get("guildCommandBuilderActions");
+	const session = await builderActions?.execute({ action: "requireBuilderSession", interaction });
 	if (!session) return;
 
 	const modal = new ModalBuilder().setCustomId("M_guildcmd_setcolor").setTitle("Đặt màu accent");
