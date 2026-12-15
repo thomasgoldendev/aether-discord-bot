@@ -4,9 +4,9 @@ This file provides guidance to AI coding agents when working with code in this r
 
 ## Project Overview
 
-**AetherBot** — a feature-rich Discord bot built with **discord.js** and the **ziplayer** music framework. It is
-actively developed; the codebase mixes English and Vietnamese (the bot targets Vietnamese users; strings often use `lang.<key>`
-lookups and fall back to `" "`).
+**AetherBot** — a feature-rich Discord bot built with **discord.js** and the **ziplayer** music framework. It is actively
+developed; the codebase mixes English and Vietnamese (the bot targets Vietnamese users; strings often use `lang.<key>` lookups and
+fall back to `" "`).
 
 ## Commands
 

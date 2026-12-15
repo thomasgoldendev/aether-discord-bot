@@ -1,7 +1,7 @@
 # Contributing to AetherBot
 
-Thank you for your interest in contributing to AetherBot. This guide covers the project setup, contribution workflow, and checks to
-run before opening a pull request.
+Thank you for your interest in contributing to AetherBot. This guide covers the project setup, contribution workflow, and checks
+to run before opening a pull request.
 
 ## Code of Conduct
 

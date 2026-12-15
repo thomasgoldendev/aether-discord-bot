@@ -424,7 +424,11 @@ const testMongo = async (value) => {
 	let client;
 	try {
 		const { MongoClient } = require("mongoose").mongo;
-		client = new MongoClient(normalized, { serverSelectionTimeoutMS: 8000, connectTimeoutMS: 8000, appName: "aetherbot-config-test" });
+		client = new MongoClient(normalized, {
+			serverSelectionTimeoutMS: 8000,
+			connectTimeoutMS: 8000,
+			appName: "aetherbot-config-test",
+		});
 		await client.connect();
 		const db = client.db();
 		await db.command({ ping: 1 });

@@ -15,12 +15,18 @@
 
 ## Features
 
-- **Music & Web Audio Streaming** — Interactive player controls, queue management, search, multi-bot voice channel support, and an authenticated per-user browser Opus streaming API (`POST /api/stream/play`, `GET /api/stream/state` via SSE, `POST /api/stream/control`, and `/ws/stream`).
-- **Voice Commands & AI Assistant** — Hands-free voice controls (English & Vietnamese) and an integrated Google Gemini AI assistant (`@google/generative-ai`).
+- **Music & Web Audio Streaming** — Interactive player controls, queue management, search, multi-bot voice channel support, and an
+  authenticated per-user browser Opus streaming API (`POST /api/stream/play`, `GET /api/stream/state` via SSE,
+  `POST /api/stream/control`, and `/ws/stream`).
+- **Voice Commands & AI Assistant** — Hands-free voice controls (English & Vietnamese) and an integrated Google Gemini AI
+  assistant (`@google/generative-ai`).
 - **Lyrics** — Real-time synced and plain lyrics powered by [Lrclib](https://lrclib.net).
-- **Moderation & Server Automation** — Ban, kick, timeout, purge, auto-responder, giveaways, ticket system, custom animated welcome/goodbye cards, join-to-create voice channels, YouTube notifications, and per-guild custom slash commands.
-- **Games, Economy & Localization** — Built-in mini-games (2048, blackjack, coinflip, slots, snake, battle, tic-tac-toe, wheel, hunting/lootboxes), leveling/XP, and multi-language support (`en`, `vi`, `ja`).
-- **Built-in Web Server & Local Config UI** — Integrated Hono HTTP & WebSocket server with a localhost-only setup interface for managing `.env` and `config.js`.
+- **Moderation & Server Automation** — Ban, kick, timeout, purge, auto-responder, giveaways, ticket system, custom animated
+  welcome/goodbye cards, join-to-create voice channels, YouTube notifications, and per-guild custom slash commands.
+- **Games, Economy & Localization** — Built-in mini-games (2048, blackjack, coinflip, slots, snake, battle, tic-tac-toe, wheel,
+  hunting/lootboxes), leveling/XP, and multi-language support (`en`, `vi`, `ja`).
+- **Built-in Web Server & Local Config UI** — Integrated Hono HTTP & WebSocket server with a localhost-only setup interface for
+  managing `.env` and `config.js`.
 
 ---
 
@@ -29,8 +35,9 @@
 ### Prerequisites
 
 - **Node.js 24.x** and **npm**
-- A [Discord Application](https://discord.com/developers/applications) with **Presence**, **Server Members**, and **Message Content** Privileged Gateway Intents enabled
-- *(Optional)* MongoDB URI (falls back automatically to SQLite or in-memory storage) and a Google Gemini API key
+- A [Discord Application](https://discord.com/developers/applications) with **Presence**, **Server Members**, and **Message
+  Content** Privileged Gateway Intents enabled
+- _(Optional)_ MongoDB URI (falls back automatically to SQLite or in-memory storage) and a Google Gemini API key
 
 ### 1. Install Dependencies
 
@@ -46,7 +53,9 @@ Launch the standalone localhost configuration editor:
 node . --config
 ```
 
-Open `http://localhost:2003/config` (or your configured `SERVER_PORT`), enter your Discord `TOKEN` in the **Environment (.env)** section, verify the login, and adjust `config.js` as needed. Alternatively, copy `.env.example` → `.env` and `config.js.example` → `config.js` manually.
+Open `http://localhost:2003/config` (or your configured `SERVER_PORT`), enter your Discord `TOKEN` in the **Environment (.env)**
+section, verify the login, and adjust `config.js` as needed. Alternatively, copy `.env.example` → `.env` and `config.js.example` →
+`config.js` manually.
 
 ### 3. Run
 
