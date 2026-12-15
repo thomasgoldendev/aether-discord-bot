@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-We, as contributors and maintainers of **Ziji Bot**, pledge to make participation in our project and community a harassment-free
+We, as contributors and maintainers of **AetherBot**, pledge to make participation in our project and community a harassment-free
 experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience,
 nationality, personal appearance, race, religion, or sexual identity and orientation.
 
@@ -43,16 +43,15 @@ Code of Conduct. They may also temporarily or permanently restrict a contributor
 
 ## Scope
 
-This Code of Conduct applies within all project spaces, including the GitHub repository, issue tracker, pull requests, and the
-[Discord support server](https://discord.gg/wbhBExpMNj). It also applies in public spaces when an individual is representing the
-project or its community.
+This Code of Conduct applies within all project spaces, including the repository, issue tracker, pull requests, and community
+channels. It also applies in public spaces when an individual is representing the project or its community.
 
 ---
 
 ## Reporting and Enforcement
 
-To report abusive, harassing, or otherwise unacceptable behavior, contact a project maintainer privately through the
-[Discord support server](https://discord.gg/wbhBExpMNj). Do not post sensitive details in a public issue or pull request.
+To report abusive, harassing, or otherwise unacceptable behavior, contact a project maintainer privately. Do not post sensitive
+details in a public issue or pull request.
 
 Please include enough information for the maintainers to understand and review the incident. Reports will be handled as
 confidentially as reasonably possible and shared only as needed to investigate and respond. Maintainers will review reports
@@ -76,12 +75,3 @@ determined by other project maintainers.
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1.
 
 For answers to common questions about this code of conduct, see the [FAQ](https://www.contributor-covenant.org/faq).
-
----
-
-<div align="center">
-
-[Add Bot](https://discord.com/oauth2/authorize?client_id=1501197759754272928) • [Support Server](https://discord.gg/wbhBExpMNj) •
-[GitHub](https://github.com/zijipia/Ziji-bot-discord)
-
-</div>

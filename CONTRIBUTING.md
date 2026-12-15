@@ -1,12 +1,12 @@
-# Contributing to Ziji Bot
+# Contributing to AetherBot
 
-Thank you for your interest in contributing to Ziji Bot. This guide covers the project setup, contribution workflow, and checks to
+Thank you for your interest in contributing to AetherBot. This guide covers the project setup, contribution workflow, and checks to
 run before opening a pull request.
 
 ## Code of Conduct
 
 Participation in this project is covered by our [Code of Conduct](CODE_OF_CONDUCT.md). Please report concerns privately to a
-maintainer through the [Discord support server](https://discord.gg/wbhBExpMNj).
+project maintainer.
 
 ## Getting Started
 
@@ -20,8 +20,8 @@ maintainer through the [Discord support server](https://discord.gg/wbhBExpMNj).
 ### Setup
 
 ```bash
-git clone https://github.com/ZiProject/Ziji-bot-discord.git
-cd Ziji-bot-discord
+git clone <repository-url>
+cd aether-discord-bot
 npm install
 ```
 
@@ -92,4 +92,4 @@ Open a [bug report](.github/ISSUE_TEMPLATE/bug_report.md) and include:
 Open a [feature request](.github/ISSUE_TEMPLATE/feature_request.md). Explain the problem the feature would solve and include
 examples or context that could help evaluate the request.
 
-For questions, use the [Discord support server](https://discord.gg/wbhBExpMNj).
+For questions, please open an issue or discussion in the repository.

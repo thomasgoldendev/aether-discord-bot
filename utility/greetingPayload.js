@@ -514,9 +514,9 @@ function createGreetingAnimationPayload(type) {
 				},
 			],
 			templateVariables: {
-				userAVTurl: "https://github.com/user-attachments/assets/ebbf178f-a0af-468c-bc6d-34f0502f30a8",
-				userName: "ziji",
-				guildName: "Hội Vô Danh 2",
+				userAVTurl: "",
+				userName: "AetherUser",
+				guildName: "Aether Server",
 			},
 		},
 	};

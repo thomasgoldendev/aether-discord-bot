@@ -72,7 +72,7 @@ console.timeEnd("init time");
 
 const initialize = async () => {
 	console.time("load time");
-	logger.info("Initializing Ziji Bot...");
+	logger.info("Initializing AetherBot...");
 	startup.initHooks();
 
 	await Promise.all([

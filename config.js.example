@@ -75,20 +75,20 @@ module.exports = {
 		 * ID của server hỗ trợ
 		 * Support server ID
 		 */
-		SupportServer: "https://discord.gg/wUk3hzqa2f",
+		SupportServer: "",
 
 		/**
 		 * Link mời bot
 		 * Bot's invite link
 		 */
-		InviteBot: "https://discord.com/oauth2/authorize?client_id=1501197759754272928",
+		InviteBot: "",
 
 		/**
 		 * Link ảnh banner
 		 * Banner image link
 		 */
-		Banner: "https://media.discordapp.net/attachments/1064851388221358153/1209448467077005332/image.png",
-		webBackground: "https://media.discordapp.net/attachments/1064851388221358153/1209448467077005332/image.png",
+		Banner: "",
+		webBackground: "",
 
 		/**
 		 * Link ảnh Background - Không sử dụng discordapp cdn
@@ -162,17 +162,17 @@ module.exports = {
 		 * Link cài đặt người dùng cho bot
 		 * User-setting for bot link
 		 */
-		dashboardUrl: "https://bot.ziji.best",
+		dashboardUrl: "",
 		/**
 		 * Link điều khiển nhạc
 		 * Music controller link
 		 */
-		musicControllerUrl: 'https://garret-bot-web.vercel.app',
+		musicControllerUrl: "",
 		/**
 		 * Link trạng thái bot
 		 * Bot status page
 		 */
-		statusUrl: 'https://garretapp.betteruptime.com/',
+		statusUrl: "",
 	},
 
 	/**

@@ -45,7 +45,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 			.setTitle("❌ Không có quyền truy cập")
 			.setColor("#FF0000")
 			.setDescription("Chỉ có Owner bot mới được sử dụng lệnh này!")
-			.setFooter({ text: "ZiBot • Access Denied" })
+			.setFooter({ text: "AetherBot • Access Denied" })
 			.setTimestamp();
 
 		return interaction.reply({ embeds: [noPermEmbed], ephemeral: true });
@@ -155,7 +155,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 				{ name: "🔍 Reason", value: reason, inline: false },
 			])
 			.setFooter({
-				text: `Admin: ${interaction.user.username} • ZiBot Error Log`,
+				text: `Admin: ${interaction.user.username} • AetherBot Error Log`,
 				iconURL: interaction.user.displayAvatarURL(),
 			})
 			.setTimestamp();

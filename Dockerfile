@@ -28,5 +28,5 @@ EXPOSE 2003
 
 CMD ["node", "index.js"]
 
-# Build Comamnd
-# docker build -t zibot .
+# Build Command
+# docker build -t aetherbot .

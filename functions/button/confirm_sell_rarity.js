@@ -146,7 +146,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 				},
 			)
 			.setFooter({
-				text: `💰 Excellent ${rarity} collection sale! • ZiBot Market`,
+				text: `💰 Excellent ${rarity} collection sale! • AetherBot Market`,
 				iconURL: interaction.client.user.displayAvatarURL(),
 			})
 			.setTimestamp();

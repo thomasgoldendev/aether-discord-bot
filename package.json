@@ -1,7 +1,7 @@
 {
-	"name": "ziji-bot-discord",
+	"name": "aether-discord-bot",
 	"version": "10.1.1",
-	"description": "Ziji bot discord",
+	"description": "AetherBot — a feature-rich Discord bot",
 	"main": "index.js",
 	"scripts": {
 		"start": "cross-env NODE_ENV=production node --expose-gc index.js",
@@ -15,21 +15,12 @@
 		"check": "prettier --ignore-path .gitignore --check .",
 		"format": "prettier --ignore-path .gitignore --write ."
 	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/zijipia/Ziji-bot-discord.git"
-	},
 	"keywords": [
-		"ziji",
-		"ziji-bot-discord",
-		"zibot"
+		"aetherbot",
+		"aether-discord-bot",
+		"discord-bot"
 	],
-	"author": "Ziji",
 	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/zijipia/Ziji-bot-discord/issues"
-	},
-	"homepage": "https://github.com/zijipia/Ziji-bot-discord#readme",
 	"dependencies": {
 		"@google/generative-ai": "^0.24.0",
 		"@hono/node-server": "^2.1.3",

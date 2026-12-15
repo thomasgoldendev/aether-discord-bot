@@ -208,7 +208,7 @@ async function showCooldownMessage(interaction, cooldownCheck, userDB) {
 		})
 		.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 		.setFooter({
-			text: `${huntEmoji} Hãy chuẩn bị sẵn sàng cho cuộc hunt tiếp theo! • ZiBot Hunt System`,
+			text: `${huntEmoji} Hãy chuẩn bị sẵn sàng cho cuộc hunt tiếp theo! • AetherBot Hunt System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -546,7 +546,7 @@ async function sendHuntSuccessMessage(interaction, huntResult, xpReward, huntCos
 	const randomMessage = motivationalMessages[Math.floor(Math.random() * motivationalMessages.length)];
 
 	successEmbed.setFooter({
-		text: `${huntEmoji} ${randomMessage} • ZiBot Hunt System`,
+		text: `${huntEmoji} ${randomMessage} • AetherBot Hunt System`,
 		iconURL: interaction.client.user.displayAvatarURL(),
 	});
 
@@ -575,7 +575,7 @@ async function handleCommandError(interaction, error) {
 			inline: false,
 		})
 		.setFooter({
-			text: `${sparkleEmoji} ZiBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
+			text: `${sparkleEmoji} AetherBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();

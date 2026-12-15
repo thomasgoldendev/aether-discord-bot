@@ -110,7 +110,7 @@ async function showEmptyZoo(interaction, targetUser) {
 		)
 		.setThumbnail(targetUser.displayAvatarURL({ dynamic: true }))
 		.setFooter({
-			text: `${sparkleEmoji} Bắt đầu cuộc phiêu lưu hunt ngay hôm nay! • ZiBot Zoo`,
+			text: `${sparkleEmoji} Bắt đầu cuộc phiêu lưu hunt ngay hôm nay! • AetherBot Zoo`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -254,7 +254,7 @@ async function showZooCollection(interaction, targetUser, userDB, filterRarity) 
 
 	// Footer
 	embed.setFooter({
-		text: `${sparkleEmoji} ${isOwnZoo ? "Tiếp tục hunt để mở rộng collection!" : "Gửi lời chúc may mắn cho " + userName + "!"} • ZiBot Zoo`,
+		text: `${sparkleEmoji} ${isOwnZoo ? "Tiếp tục hunt để mở rộng collection!" : "Gửi lời chúc may mắn cho " + userName + "!"} • AetherBot Zoo`,
 		iconURL: interaction.client.user.displayAvatarURL(),
 	});
 
@@ -330,7 +330,7 @@ async function handleCommandError(interaction, error) {
 			inline: false,
 		})
 		.setFooter({
-			text: `${sparkleEmoji} ZiBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
+			text: `${sparkleEmoji} AetherBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();

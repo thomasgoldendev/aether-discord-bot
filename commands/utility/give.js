@@ -97,7 +97,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 				})
 				.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 				.setFooter({
-					text: "ZiBot • Give System",
+					text: "AetherBot • Give System",
 					iconURL: interaction.client.user.displayAvatarURL(),
 				})
 				.setTimestamp();
@@ -177,7 +177,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 			)
 			.setThumbnail(targetUser.displayAvatarURL({ dynamic: true }))
 			.setFooter({
-				text: `${senderName} đã được +${GIVE_XP_REWARD} XP • ZiBot Give System`,
+				text: `${senderName} đã được +${GIVE_XP_REWARD} XP • AetherBot Give System`,
 				iconURL: interaction.user.displayAvatarURL(),
 			})
 			.setTimestamp();
@@ -311,7 +311,7 @@ async function sendReceiverNotification(receiver, sender, amount, message, newBa
 			)
 			.setThumbnail(sender.displayAvatarURL({ dynamic: true }))
 			.setFooter({
-				text: "ZiBot • Give System",
+				text: "AetherBot • Give System",
 				iconURL: sender.client.user.displayAvatarURL(),
 			})
 			.setTimestamp();

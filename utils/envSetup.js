@@ -48,8 +48,8 @@ const ENV_SCHEMA = [
 				label: "MongoDB URI (MONGO)",
 				type: "secret",
 				testable: "live",
-				placeholder: "mongodb+srv://user:pass@cluster.mongodb.net/ziji?retryWrites=true&w=majority",
-				help: "Để trống hoặc kết nối lỗi thì bot tự dùng SQLite. Nên có tên database ở cuối (ví dụ /ziji).",
+				placeholder: "mongodb+srv://user:pass@cluster.mongodb.net/aetherbot?retryWrites=true&w=majority",
+				help: "Để trống hoặc kết nối lỗi thì bot tự dùng SQLite. Nên có tên database ở cuối (ví dụ /aetherbot).",
 			},
 			{
 				key: "SQLITE_DATABASE_URL",
@@ -104,7 +104,7 @@ const ENV_SCHEMA = [
 				help: 'Dùng "*" hoặc danh sách origin cách nhau bằng dấu phẩy.',
 			},
 			{ key: "DASHBOARD_URL", label: "Dashboard URL", type: "text", testable: "live", placeholder: "http://localhost:3000/" },
-			{ key: "API_URL", label: "API URL", type: "text", testable: "live", placeholder: "https://api.ziji.best" },
+			{ key: "API_URL", label: "API URL", type: "text", testable: "live", placeholder: "http://localhost:4012" },
 			{ key: "JWT_SECRET", label: "JWT secret", type: "secret", testable: "format", generate: true },
 		],
 	},
@@ -424,7 +424,7 @@ const testMongo = async (value) => {
 	let client;
 	try {
 		const { MongoClient } = require("mongoose").mongo;
-		client = new MongoClient(normalized, { serverSelectionTimeoutMS: 8000, connectTimeoutMS: 8000, appName: "ziji-config-test" });
+		client = new MongoClient(normalized, { serverSelectionTimeoutMS: 8000, connectTimeoutMS: 8000, appName: "aetherbot-config-test" });
 		await client.connect();
 		const db = client.db();
 		await db.command({ ping: 1 });

@@ -59,7 +59,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 			});
 		}
 
-		// Extract cookieId from footer text: "... • ID:cookieId • ZiBot"
+		// Extract cookieId from footer text: "... • ID:cookieId • AetherBot"
 		const footerMatch = embed.footer.text.match(/ID:([^•]+)/);
 		if (!footerMatch) {
 			console.error("Thank cookie - No cookie ID found in footer");
@@ -268,7 +268,7 @@ module.exports.execute = async ({ interaction, lang }) => {
 						`**${user.username}** đã cảm ơn bạn vì chiếc cookie!\n\n${zigoldEmoji} Bạn nhận được **+${THANK_REWARD}** ZiGold bonus!`,
 					)
 					.setThumbnail(user.displayAvatarURL({ dynamic: true }))
-					.setFooter({ text: "ZiBot Cookie System • Kindness Rewards" })
+					.setFooter({ text: "AetherBot Cookie System • Kindness Rewards" })
 					.setTimestamp();
 
 				await giverUser.send({ embeds: [dmEmbed] });

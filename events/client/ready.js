@@ -28,7 +28,7 @@ module.exports = {
 
 		client.user.setStatus(config?.botConfig?.Status || "online");
 		client.user.setActivity({
-			name: config?.botConfig?.ActivityName || "ziji",
+			name: config?.botConfig?.ActivityName || "AetherBot",
 			type: ActivityType[config?.botConfig?.ActivityType] || ActivityType.Playing,
 			timestamps: {
 				start: Date.now(),

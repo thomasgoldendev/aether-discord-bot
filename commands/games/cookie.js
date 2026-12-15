@@ -241,7 +241,7 @@ async function giveCookie(interaction, targetUser, DataBase, ZiRank) {
 		)
 		.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 		.setFooter({
-			text: `${isSpecialCookie ? "🌟 Special cookie bonus!" : "💖 Spread the love with cookies!"} • ID:${cookieId} • ZiBot`,
+			text: `${isSpecialCookie ? "🌟 Special cookie bonus!" : "💖 Spread the love with cookies!"} • ID:${cookieId} • AetherBot`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -281,7 +281,7 @@ async function giveCookie(interaction, targetUser, DataBase, ZiRank) {
 			)
 			.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 			.setFooter({
-				text: `ID:${cookieId} • ZiBot Cookie Delivery Service`,
+				text: `ID:${cookieId} • AetherBot Cookie Delivery Service`,
 				iconURL: interaction.client.user.displayAvatarURL(),
 			})
 			.setTimestamp();
@@ -347,7 +347,7 @@ async function showCookieStats(interaction, DataBase) {
 		)
 		.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 		.setFooter({
-			text: `💡 Sử dụng /cookie @user để tặng cookie! • ZiBot Cookie System`,
+			text: `💡 Sử dụng /cookie @user để tặng cookie! • AetherBot Cookie System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();

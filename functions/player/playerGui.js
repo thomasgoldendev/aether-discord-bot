@@ -207,7 +207,7 @@ module.exports = {
 			new StringSelectMenuOptionBuilder()
 				.setLabel("No Track")
 				.setDescription("XX:XX")
-				.setValue("Ziji Bot")
+				.setValue("AetherBot")
 				.setEmoji(`${ZiIcons.Playbutton}`),
 		];
 

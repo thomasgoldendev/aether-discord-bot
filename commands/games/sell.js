@@ -351,7 +351,7 @@ async function sellByRarity(interaction, userDB, rarity, amount, DataBase, ZiRan
 			},
 		)
 		.setFooter({
-			text: `💰 New balance: ${saleResult.coin.toLocaleString()} ZiGold • ZiBot Market`,
+			text: `💰 New balance: ${saleResult.coin.toLocaleString()} ZiGold • AetherBot Market`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();

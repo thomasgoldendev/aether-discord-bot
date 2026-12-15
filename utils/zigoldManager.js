@@ -61,7 +61,7 @@ class ZigoldManager {
 			)
 			.setThumbnail(targetUser.displayAvatarURL({ dynamic: true }))
 			.setFooter({
-				text: `Admin: ${adminUser.username} • ZiBot Secure Transaction`,
+				text: `Admin: ${adminUser.username} • AetherBot Secure Transaction`,
 				iconURL: adminUser.displayAvatarURL(),
 			})
 			.setTimestamp();
@@ -79,7 +79,7 @@ class ZigoldManager {
 					{ name: "🔐 Secure Transaction", value: "Verified & Logged", inline: true },
 				)
 				.setThumbnail(clientUser.displayAvatarURL())
-				.setFooter({ text: "ZiBot • Secure ZiGold System" })
+				.setFooter({ text: "AetherBot • Secure ZiGold System" })
 				.setTimestamp();
 
 			await targetUser.send({ embeds: [dmEmbed] });
@@ -129,7 +129,7 @@ class ZigoldManager {
 			)
 			.setThumbnail(targetUser.displayAvatarURL({ dynamic: true }))
 			.setFooter({
-				text: `Admin: ${adminUser.username} • ZiBot Secure Transaction`,
+				text: `Admin: ${adminUser.username} • AetherBot Secure Transaction`,
 				iconURL: adminUser.displayAvatarURL(),
 			})
 			.setTimestamp();
@@ -148,7 +148,7 @@ class ZigoldManager {
 					{ name: "📞 Support", value: "Contact admin if you have questions", inline: false },
 				)
 				.setThumbnail(clientUser.displayAvatarURL())
-				.setFooter({ text: "ZiBot • Secure ZiGold System" })
+				.setFooter({ text: "AetherBot • Secure ZiGold System" })
 				.setTimestamp();
 
 			await targetUser.send({ embeds: [dmEmbed] });

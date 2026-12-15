@@ -58,18 +58,24 @@ function buildHelpMenu({ user, bot, lang }) {
 
 	const row = new ActionRowBuilder().addComponents(selectMenu);
 
-	const row2 = new ActionRowBuilder().addComponents(
-		new ButtonBuilder()
-			.setLabel("Support Server")
-			.setStyle(ButtonStyle.Link)
-			.setEmoji(ZiIcons.fillter)
-			.setURL(config.botConfig?.SupportServer || "https://discord.gg/wUk3hzqa2f"),
+	const linkButtons = [];
+	if (config.botConfig?.SupportServer) {
+		linkButtons.push(
+			new ButtonBuilder()
+				.setLabel("Support Server")
+				.setStyle(ButtonStyle.Link)
+				.setEmoji(ZiIcons.fillter)
+				.setURL(config.botConfig.SupportServer),
+		);
+	}
+	linkButtons.push(
 		new ButtonBuilder()
 			.setLabel("Invite Bot")
 			.setStyle(ButtonStyle.Link)
 			.setEmoji(ZiIcons.fillter)
-			.setURL(config.botConfig?.InviteBot || `https://discord.com/oauth2/authorize?client_id=${interaction.client.user.id}`),
+			.setURL(config.botConfig?.InviteBot || `https://discord.com/oauth2/authorize?client_id=${bot.user.id}`),
 	);
+	const row2 = new ActionRowBuilder().addComponents(...linkButtons);
 	return (code = {
 		embeds: [embed],
 		components: [row, row2],

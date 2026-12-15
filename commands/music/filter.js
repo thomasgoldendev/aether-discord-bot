@@ -45,7 +45,7 @@ module.exports.execute = async ({ interaction, lang, player }) => {
 					)
 					.setTimestamp()
 					.setFooter({
-						text: "ZiBot • Fillter",
+						text: "AetherBot • Filter",
 						iconURL: interaction.client.user.displayAvatarURL(),
 					}),
 				new EmbedBuilder()
@@ -54,7 +54,7 @@ module.exports.execute = async ({ interaction, lang, player }) => {
 					.setColor(lang?.color || "Random")
 					.setTimestamp()
 					.setFooter({
-						text: "ZiBot • Fillter",
+						text: "AetherBot • Filter",
 						iconURL: interaction.client.user.displayAvatarURL(),
 					}),
 			],

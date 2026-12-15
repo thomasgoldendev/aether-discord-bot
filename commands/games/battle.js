@@ -184,7 +184,7 @@ async function showCooldownMessage(interaction, cooldownCheck) {
 		})
 		.setThumbnail(interaction.user.displayAvatarURL({ dynamic: true }))
 		.setFooter({
-			text: `${battleEmoji} Hãy chuẩn bị chiến thuật cho battle tiếp theo! • ZiBot Battle System`,
+			text: `${battleEmoji} Hãy chuẩn bị chiến thuật cho battle tiếp theo! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -211,7 +211,7 @@ async function showNoAnimalsError(interaction, isChallenger) {
 			`**${sparkleEmoji} ${isChallenger ? "Bạn" : "Bạn"} cần ít nhất 1 animal để battle!**\n\n🏹 Sử dụng \`/hunt\` để bắt animals trước!\n${rocketEmoji} Hãy tạo đội hình mạnh mẽ!`,
 		)
 		.setFooter({
-			text: `${battleEmoji} Hunt animals để bắt đầu battle! • ZiBot Battle System`,
+			text: `${battleEmoji} Hunt animals để bắt đầu battle! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -227,7 +227,7 @@ async function showOpponentNoAnimalsError(interaction, opponent) {
 			`**${sparkleEmoji} ${opponent.username} chưa có animals để battle!**\n\n🏹 Họ cần hunt animals trước!\n${rocketEmoji} Hãy challenge người khác hoặc battle PvE!`,
 		)
 		.setFooter({
-			text: `${battleEmoji} Tìm đối thủ xứng tầm khác! • ZiBot Battle System`,
+			text: `${battleEmoji} Tìm đối thủ xứng tầm khác! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -243,7 +243,7 @@ async function showCannotChallengeSelf(interaction) {
 			`**${sparkleEmoji} Bạn không thể challenge chính mình!**\n\n${battleEmoji} Sử dụng \`\`\`text\n/battle\n\`\`\` không có opponent để battle PvE!\n${rocketEmoji} Hoặc tag một user khác để challenge!`,
 		)
 		.setFooter({
-			text: `${battleEmoji} Hãy tìm đối thủ xứng tầm! • ZiBot Battle System`,
+			text: `${battleEmoji} Hãy tìm đối thủ xứng tầm! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -259,7 +259,7 @@ async function showCannotChallengeBot(interaction) {
 			`**${sparkleEmoji} Bạn không thể challenge bot!**\n\n${battleEmoji} Sử dụng \`\`\`text\n/battle\n\`\`\` để battle PvE!\n${rocketEmoji} Hoặc challenge một user thật!`,
 		)
 		.setFooter({
-			text: `${battleEmoji} Hãy challenge đối thủ là con người! • ZiBot Battle System`,
+			text: `${battleEmoji} Hãy challenge đối thủ là con người! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -576,7 +576,7 @@ async function showBattleResult(interaction, battleResult, userDB) {
 	const randomMessage = messages[Math.floor(Math.random() * messages.length)];
 
 	battleEmbed.setFooter({
-		text: `${battleEmoji} ${randomMessage} • ZiBot Battle System`,
+		text: `${battleEmoji} ${randomMessage} • AetherBot Battle System`,
 		iconURL: interaction.client.user.displayAvatarURL(),
 	});
 
@@ -601,7 +601,7 @@ async function showPvPChallenge(interaction, opponent, challengerData, opponentD
 			`**${sparkleEmoji} PvP battles đang được phát triển!**\n\n🚧 **Coming Soon:**\n• Player vs Player battles\n• Tournament system\n• Betting system\n• Guild wars\n\n${battleEmoji} Hiện tại hãy sử dụng \`/battle\` để battle PvE!`,
 		)
 		.setFooter({
-			text: `${sparkleEmoji} PvP system sẽ có trong update tiếp theo! • ZiBot Battle System`,
+			text: `${sparkleEmoji} PvP system sẽ có trong update tiếp theo! • AetherBot Battle System`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
@@ -622,7 +622,7 @@ async function handleCommandError(interaction, error) {
 			inline: false,
 		})
 		.setFooter({
-			text: `${sparkleEmoji} ZiBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
+			text: `${sparkleEmoji} AetherBot luôn cố gắng mang đến trải nghiệm tốt nhất!`,
 			iconURL: interaction.client.user.displayAvatarURL(),
 		})
 		.setTimestamp();
